@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Resume using CSS </title>
+    <style> 
+    
+        .btn{
+            background-color: rgb(123, 123, 226);
+            padding: 10px 20px ;
+            border-radius: 5px ;
+            color: white;
+            transition: all 1.3s ease;
+        }
+        .btn:hover{
+               color: rgb(0, 0, 0);
+        }
+        .section-title {
+            border-bottom: 2px solid rgb(60, 107, 136);
+            margin: 30px 0 15px;
+        }
+
+        .section-title span {
+            background-color: rgb(60, 107, 136);
+            color: whitesmoke;
+            padding: 6px 14px;
+            font-weight: bold;
+            font-size: 16px;
+            display: inline-block;
+        }
+
+        .background {
+            background-color: rgb(60, 107, 136);
+            color: whitesmoke;
+            padding: 5px;
+        }
+
+        body {
+            border: 20px;
+            padding: 0px;
+        }
+
+        table {
+            text-align: left;
+        }
+
+        .resume-header {
+            display: flex;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .section-experience {
+            max-width: 900px;
+            padding-top: 40px;
+            margin: 0 auto;
+        }
+
+        .experience-container {
+
+            display: flex;
+            width: 100%;
+            gap: 20px;
+        }
+
+        .border-top {
+            border-top: 2px solid rgb(60, 107, 136);
+        }
+
+        .experience-left {
+            width: 159px;
+        }
+
+        .experience-title {
+            font-size: 25px;
+            background-color: rgb(60, 107, 136); 
+            color: white;
+        }
+
+        #company2 {
+            display: flex;
+        }
+    .experience-right p ,
+     .experience-left p {
+           color: black; 
+     } 
+    </style>
+</head>
+
+<body>
+<!-- example for btn -->
+    <!-- <a class="btn"> Hello</a> -->
+    <div class="resume-header background">
+        <div class="header-resume-left">
+            <h1> STEPHEN JOHN </h1>
+            <div> <h2>Your Designation </h2> </div>
+            <p> My name is Stephen John. Lorem ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem ipsum has been the industry's standard dummy text since the 1500's, when an unknown printer. </p>
+            <p> &#9742; telephone | &#9993; email | &#128205; Address,City,ST ZIP Code </p>
+        </div>
+
+        <div class="header-resume-right">
+            <img src="myphoto.png" alt="my photo">
+        </div>
+    </div>
+
+    <div class="section-experience">
+        <span class="experience-title"> WORK EXPERIENCE </span>
+        <div class="experience-container  border-top">
+            <div class="experience-left ">
+                <h3> Job Title 1 </h3>
+                <p> Date from-to </p>
+            </div>
+
+            <div class="experience-right">
+                <h3> Company Name</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio quibusdam,
+                    praesentium, beatae rerum est quo earum cum ipsa totam incidunt mollitia magnam accusantium sit
+                    nobis ea
+                    laborum, autem officia aliquam! </p>
+            </div>
+        </div>
+        <div class="experience-container">
+            <div class="experience-left">
+                <h3> Job Title 1 </h3>
+                <p> Date from-to </p>
+            </div>
+
+            <div class="experience-right">
+                <h3> Company Name</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio quibusdam,
+                    praesentium, beatae rerum est quo earum cum ipsa totam incidunt mollitia magnam accusantium sit
+                    nobis ea
+                    laborum, autem officia aliquam! </p>
+            </div>
+        </div>
+    </div> 
+     
+     <div class="section-experience">
+        <span class="experience-title"> EDUCATION </span>
+        <div class="experience-container  border-top">
+            <div class="experience-left ">
+                <h3> Job Title 1 </h3>
+                <p> Date from-to </p>
+            </div>
+
+            <div class="experience-right">
+                <h3> Company Name</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio quibusdam,
+                    praesentium, beatae rerum est quo earum cum ipsa totam incidunt mollitia magnam accusantium sit
+                    nobis ea
+                    laborum, autem officia aliquam! </p>
+            </div>
+        </div>
+        <div class="experience-container">
+            <div class="experience-left">
+                <h3> Job Title 2 </h3>
+                <p> Date from-to </p>
+            </div>
+
+            <div class="experience-right">
+                <h3> Company Name</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio quibusdam,
+                    praesentium, beatae rerum est quo earum cum ipsa totam incidunt mollitia magnam accusantium sit
+                    nobis ea
+                    laborum, autem officia aliquam! </p>
+            </div>
+        </div>
+    </div>  
+    <div class="section-experience ">
+        <span class="experience-title boder-top"> COMMUNICATION  </span>  
+        <p class="border-top"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam quis odio, ducimus delectus aperiam sunt neque ratione quibusdam earum hic ab eligendi beatae sit corporis?</p>
+</body>
+
+</html>
